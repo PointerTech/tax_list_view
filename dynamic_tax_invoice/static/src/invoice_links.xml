@@ -1,0 +1,13 @@
+<templates xml:space="preserve">
+    <t t-name="dynamic_tax_invoice.InvoiceLinks">
+        <div class="d-flex flex-wrap gap-1">
+            <t t-foreach="invoices" t-as="inv" t-key="inv.id">
+                <a href="#"
+                   class="badge rounded-pill text-bg-light border text-primary text-decoration-none px-2 py-1"
+                   t-on-click="(ev) => this.openInvoice(ev, inv.id)">
+                    <t t-esc="inv.name"/>
+                </a>
+            </t>
+        </div>
+    </t>
+</templates>

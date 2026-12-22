@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<templates xml:space="preserve">
+    <t t-inherit="web.ListRenderer.RecordRow" t-inherit-mode="extension">
+        <xpath expr="//t[@t-if=&quot;column.type === 'button_group'&quot;]" position="before">
+            <td t-if="column.type === 'document_tax_amount'" class="o_data_cell text-end" t-att-name="column.name" t-on-keydown="(ev) =&gt; this.onCellKeydown(ev, group, record)" tabindex="-1">
+                <t t-esc="getDocumentTaxAmount(column, record)"/>
+            </td>
+        </xpath>
+    </t>
+    </templates>
